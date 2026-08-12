@@ -1,0 +1,5 @@
+.env
+Text-to-SQL-Chatbot/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
